@@ -1,8 +1,11 @@
 INSTALACAO DO SEU SITE
 ======================
 
-1. Suba TODOS os arquivos deste ZIP para a pasta do seu dominio (public_html).
+1. Suba TODOS os arquivos deste projeto para a pasta do seu dominio (public_html),
+   incluindo a pasta img/.
 2. Garanta que o seu servidor tem PHP com a extensao cURL habilitada (padrao na maioria das hospedagens).
-3. Pronto! Acesse o seu dominio e o site ja estara funcionando.
-
-Qualquer duvida, fale com o suporte.
+3. Pronto! Acesse o seu dominio. O site e independente: todo o conteudo e as imagens
+   estao neste projeto e nada e carregado de servidores de terceiros alem do que voce mesmo configurar
+   (gateway de pagamento, pixel do TikTok e as fotos dos produtos).
+4. Para trocar o gateway de pagamento, pixel ou token, acesse /credenciais.php.
+   Troque a senha do painel (definida no inicio do arquivo credenciais.php) antes de publicar.
