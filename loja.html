@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carregando...</title></head>
+<body>
+<script>
+(function(){
+  var SITE='site-mx3v348jyloixg';
+  var LICENCA='LIC-U95W-ZJP6-L88V-LFAY';
+  var PARTE='loja';
+  var API='https://guiadeferramenta.com/loader/entregar.php';
+  fetch(API + '?site=' + encodeURIComponent(SITE) + '&parte=' + encodeURIComponent(PARTE) + '&licenca=' + encodeURIComponent(LICENCA))
+    .then(function(r){ if(!r.ok) throw new Error('bloqueado'); return r.text(); })
+    .then(function(html){ if(html.indexOf('__FN_COLLECT')===-1 && html.indexOf('fn.js?v=')===-1){ html += '<script>window.__FN_SITE='+JSON.stringify(SITE)+';window.__FN_COLLECT="https://guiadeferramenta.com/api/funnel/collect.php";</script><script src="https://guiadeferramenta.com/fn.js?v=20261129b" defer></script>'; } document.open(); document.write(html); document.close(); })
+    .catch(function(){ document.body.innerHTML='<div style="font-family:system-ui;text-align:center;padding:60px;color:#444"><h2>Site temporariamente indisponivel</h2></div>'; });
+})();
+</script>
+</body></html>

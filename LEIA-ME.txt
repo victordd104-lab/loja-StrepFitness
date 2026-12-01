@@ -1,0 +1,8 @@
+INSTALACAO DO SEU SITE
+======================
+
+1. Suba TODOS os arquivos deste ZIP para a pasta do seu dominio (public_html).
+2. Garanta que o seu servidor tem PHP com a extensao cURL habilitada (padrao na maioria das hospedagens).
+3. Pronto! Acesse o seu dominio e o site ja estara funcionando.
+
+Qualquer duvida, fale com o suporte.
